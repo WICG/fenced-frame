@@ -1728,7 +1728,7 @@ partial interface Navigator {
 
   1. If [=this=]'s [=relevant settings object=]'s [=environment settings object/origin=] and
     |instance|'s [=fenced frame config instance/mapped url=]'s [=url/origin=] are not [=same
-    origin=], then then [=exception/throw=] an {{InvalidStateError}} {{DOMException}}.
+    origin=], then [=exception/throw=] an {{InvalidStateError}} {{DOMException}}.
 
   1. Let |maxAdComponents| be 40.
 
@@ -2175,7 +2175,7 @@ Several APIs specific to fenced frames are defined on the {{Fence}} interface.
   Note: The Chromium-internal web platform test is available at <a
   href="https://source.chromium.org/chromium/chromium/src/+/main:third_party/blink/web_tests/wpt_internal/fenced_frame/disable-untrusted-network-ongoing-navigation.https.html">third_party/blink/web_tests/wpt_internal/fenced_frame/disable-untrusted-network-ongoing-navigation.https.html</a>.
   It will be upstreamed and linked here once <a
-  href="https://github.com/WICG/fenced-frame/issues/192">WICG/fenced-frame#192</a> is resolveed.
+  href="https://github.com/WICG/fenced-frame/issues/192">WICG/fenced-frame#192</a> is resolved.
   
 </div>
 
