@@ -4557,7 +4557,7 @@ Add the following algorithm:
      <var ignore>navigable</var>'s [=navigable/active browsing context=], [=environment/
      creation URL=] is <var ignore>currentURL</var>, [=environment/top-level creation URL=] is
      <var ignore>topLevelCreationURL</var>, [=environment/top-level origin=] is <var ignore>
-     topLevelOrigin</var>, and [=environment/partition nonce=] is <var ignore>partitionNonce.</var>
+     topLevelOrigin</var>, and [=environment/partition nonce=] is <var ignore>partitionNonce</var>.
 </div>
 
 <div algorithm="initialize the document object">
