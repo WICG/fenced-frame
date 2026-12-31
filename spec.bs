@@ -428,10 +428,10 @@ table td, table th { border-left: solid; border-right: solid; border-bottom: sol
 In a web that has its cookies and storage partitioned by top-frame site, there are occasions — such
 as interest group based advertising as provided by the [[Protected-Audience]] API, or [Conversion
 Lift
-Measurements](https://github.com/w3c/web-advertising/blob/main/support_for_advertising_use_cases.md#conversion-lift-measurement))
+Measurements](https://github.com/w3c/web-advertising/blob/main/support_for_advertising_use_cases.md#conversion-lift-measurement)
 — when it would be useful to display content from different partitions in the same page. This can
 only be done in a privacy-preserving way if the {{Document}}s that contain data from different
-partitions are isolated from each other, unable to communicate despite being re visually composed on
+partitions are isolated from each other, unable to communicate despite being visually composed on
 the same page. <{iframe}> elements are not suitable for this, since they offer many intentional
 communication channels with their embedder. This specification introduces the <{fencedframe}>
 element, a new element to embed {{Document}}s on a page that explicitly prevents communication
