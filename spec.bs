@@ -1026,7 +1026,7 @@ An <dfn for=fencedframetype>automatic beacon event</dfn> is a [=struct=] with th
 </dl>
 
 A <dfn for=fencedframetype>destination event</dfn> is either a
-[=fencedframetype/destination enum event=], a [=fencedframetype/destination URL event=], or a
+[=fencedframetype/destination enum event=], a [=fencedframetype/destination URL event=], or an
 [=fencedframetype/automatic beacon event=].
 
 <div algorithm>
@@ -1390,7 +1390,7 @@ A <dfn export>fenced frame config instance</dfn> is a [=struct=] with the follow
   :: null, or an [=fencedframetype/exfiltration budget metadata reference=]
 
   : <dfn>nested configs</dfn>
-  :: null, or an [=map=] whose [=map/keys=] are [=urn uuids=] and whose [=map/values=] are [=fenced
+  :: null, or a [=map=] whose [=map/keys=] are [=urn uuids=] and whose [=map/values=] are [=fenced
      frame configs=]
 
   : <dfn>partition nonce</dfn>
@@ -2669,7 +2669,7 @@ An <dfn for=fencedframetype>automatic beacon data mapping</dfn> is a [=map=] who
 [=fencedframetype/automatic beacon event type=]s and whose [=map/values=] are null or an
 [=fencedframetype/automatic beacon data=].
 
-An <dfn for=fencedframetype>snapshot automatic beacon store</dfn> is a [=struct=] with the
+A <dfn for=fencedframetype>snapshot automatic beacon store</dfn> is a [=struct=] with the
 following [=struct/items=]:
 
 <dl dfn-for="snapshot automatic beacon store">
@@ -3354,7 +3354,7 @@ CORP violation report=] algorithm, as leaving it unfenced may cause a privacy le
   :: an [=origin=] or null, initially null.
 
   : <dfn for="source snapshot params">initiator ancestor root referrer policy</dfn>
-  :: an [=referrer policy=] or null, initially null.
+  :: a [=referrer policy=] or null, initially null.
 
   : <dfn for="source snapshot params">target fenced frame config</dfn>
   :: a [=fenced frame config=] or null, initially null.
@@ -3379,10 +3379,10 @@ CORP violation report=] algorithm, as leaving it unfenced may cause a privacy le
   :: an [=origin=].
 
   : <dfn for="source snapshot params">automatic beacons allowed</dfn>
-  :: an [=boolean=].
+  :: a [=boolean=].
 
   : <dfn for="source snapshot params">snapshot automatic beacon store</dfn>
-  :: an [=fencedframetype/snapshot automatic beacon store=].
+  :: a [=fencedframetype/snapshot automatic beacon store=].
 
 </div>
 
@@ -4177,7 +4177,7 @@ The <dfn>fenced frame allowed permissions</dfn> are either "`private-aggregation
   `allow` attribute of the `iframe` element</a> section to "The `allow` attribute of the `iframe`
   and `fencedframe` element", and rewrite the section to read:
 
-  <{iframe}> and <{fencedframe}> elements have an respective `allow` attributes (<{iframe}>:
+  <{iframe}> and <{fencedframe}> elements have respective `allow` attributes (<{iframe}>:
   <{iframe/allow}>; <{fencedframe}>: <{fencedframe/allow}>), which contain an [=ASCII-serialized
   policy directive=].
 
